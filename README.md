@@ -407,6 +407,7 @@
 - [canvas效果集合](https://github.com/sunshine940326/canvas) ![](https://img.shields.io/github/stars/sunshine940326/canvas?style=social) ![](https://img.shields.io/github/forks/sunshine940326/canvas?style=social)
 - [shape-shifter](https://github.com/kennethcachia/shape-shifter) [[在线演示](http://www.kennethcachia.com/shape-shifter/)] - 这是一个基于用户输入使用一组粒子来渲染不同形状的画布实验。它支持多种模式:文本，倒计时，时间和图标 ![](https://img.shields.io/github/stars/kennethcachia/shape-shifter?style=social) ![](https://img.shields.io/github/forks/kennethcachia/shape-shifter?style=social)
 - [canvas-test](https://github.com/whxaxes/canvas-test) - 小的canvas效果demo
+- [mint-playground](https://github.com/mintdotgg/mint-playground) [[在线演示](https://play.mint.gg/)] - MIT 开源的交互式 Three.js / WebGL 3D Canvas 体验合集（含 3D 周期表等交互场景） ![](https://img.shields.io/github/stars/mintdotgg/mint-playground?style=social)
 
 ## 文章
 - [可视化私房菜](https://www.yuque.com/antv/blog/2021s2) - 可视化国家队的私房菜，用心烹调，以飨读者。
