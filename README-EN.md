@@ -345,6 +345,7 @@ A game engine for making classic arcade style games using Javascript and HTML5. 
 
 ### Audio Video
   - [canvid](https://github.com/gka/canvid) [[Online Demo](https://gka.github.io/canvid/)] - tiny js library for playing video on canvas elements (without audio) ![](https://img.shields.io/github/stars/gka/canvid?style=social) ![](https://img.shields.io/github/forks/gka/canvid?style=social)
+  - [headbop-engine](https://github.com/hyai-dev/headbop-engine) [[Online Demo](https://hyai-dev.github.io/headbop-engine/demo/)] - Zero-dependency HTML5 Canvas micro-engine for BPM-synced headbop animations and `#00FF00` chroma-key video overlays ![](https://img.shields.io/github/stars/hyai-dev/headbop-engine?style=social) ![](https://img.shields.io/github/forks/hyai-dev/headbop-engine?style=social)
 
 ### cursor
   - [blobity](https://github.com/gmrchk/blobity) [[Online Demo](https://blobity.dev/)] - The cursor is the heart of any interaction with the web. Why not take it to the next level? 🚀 ![](https://img.shields.io/github/stars/gmrchk/blobity?style=social) ![](https://img.shields.io/github/forks/gmrchk/blobity?style=social)

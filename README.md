@@ -350,6 +350,7 @@
 
 ### 音视频
   - [canvid](https://github.com/gka/canvid) [[在线演示](https://gka.github.io/canvid/)] - 在Canvas上播放短视频的零依赖JS库 ![](https://img.shields.io/github/stars/gka/canvid?style=social) ![](https://img.shields.io/github/forks/gka/canvid?style=social)
+  - [headbop-engine](https://github.com/hyai-dev/headbop-engine) [[在线演示](https://hyai-dev.github.io/headbop-engine/demo/)] - 零依赖 HTML5 Canvas 节拍同步点头动画与 `#00FF00` 绿幕微引擎，支持逐帧确定性渲染 ![](https://img.shields.io/github/stars/hyai-dev/headbop-engine?style=social) ![](https://img.shields.io/github/forks/hyai-dev/headbop-engine?style=social)
 
 ### 光标
   - [blobity](https://github.com/gmrchk/blobity) [[在线演示](https://blobity.dev/)] - 一个效果不错的canvas光标插件 ![](https://img.shields.io/github/stars/gmrchk/blobity?style=social) ![](https://img.shields.io/github/forks/gmrchk/blobity?style=social)
